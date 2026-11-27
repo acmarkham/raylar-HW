@@ -1,7 +1,7 @@
 # raylar-HW
 ## Caracal Raylar Hardware Repo
 
-This is the main repository for the bioacoustic platform Caracal Raylar. [Code repository](https://github.com/acmarkham/Caracal-Raylar-Smoke/). This is an updated version of the [CARACAL EVO](https://github.com/OpenWild/CaracalEvo_HW) (2021) design, which itself is an evolution of SHUMBA (2019). The main features are:
+This is the main repository for the bioacoustic platform Caracal Raylar [(code repo)](https://github.com/acmarkham/Caracal-Raylar-Smoke/). This is an updated version of the [CARACAL EVO](https://github.com/OpenWild/CaracalEvo_HW) (2021) design, which itself is an evolution of SHUMBA (2019). The main features are:
 
 The original CARACAL system is described in [Wijers, Loveridge, Macdonald, and Markham (2019)](https://doi.org/10.1080/09524622.2019.1685408): Wijers, M., Loveridge, A., Macdonald, D. W., & Markham, A. (2019). CARACAL: A versatile passive acoustic monitoring tool for wildlife research and conservation. *Bioacoustics, 30*(1), 41–57. https://doi.org/10.1080/09524622.2019.1685408
 
